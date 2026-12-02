@@ -145,7 +145,7 @@ def main():
 
         col_letter = chr(65 + col_body)
         updates.append({
-            "range": f"Sheet1!{col_letter}{i}",
+            "range": f"{sheet.title}!{col_letter}{i}",
             "values": [[new_body]]
         })
 
