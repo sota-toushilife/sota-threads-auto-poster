@@ -142,12 +142,10 @@ def main():
         idx = counters[hour] % len(pool)
         new_body = pool[idx]
         # CTAを除去
-        lines = new_body.strip().split("
-")
+        lines = new_body.strip().split("\n")
         while lines and lines[-1].strip().startswith("プロフから"):
             lines.pop()
-        new_body = "
-".join(lines).strip()
+        new_body = "\n".join(lines).strip()
         counters[hour] += 1
 
         col_letter = chr(65 + col_body)
